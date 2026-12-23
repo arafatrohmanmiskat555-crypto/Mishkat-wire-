@@ -16,7 +16,7 @@ jobs:
   build-apk:
     runs-on: ubuntu-latest
     timeout-minutes: 25
-    env:  NPM_CONFIG_LEGACY_PEER_DEPS: 'true'
+    env: NPM_CONFIG_LEGACY_PEER_DEPS: 'true'
 
     steps:
       - name: Checkout repository
